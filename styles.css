@@ -187,6 +187,14 @@
   .contact form .button { margin: 1px 6px 0 0; }
   .form-status { color: var(--muted); margin-top: 9px; font-size: 13px; }
   .form-status:empty { display: none; }
+  .career-page { min-height: 100vh; display: flex; flex-direction: column; }
+  .career-main { flex: 1; background: radial-gradient(ellipse at 75% 0%, #211039 0%, transparent 57%); }
+  .career-intro { margin-bottom: clamp(24px, 4vw, 42px); }
+  .career-intro h1 { font-size: clamp(42px, 7.2vw, 94px); }
+  .career-intro p { margin-top: 14px; color: var(--muted); font-size: clamp(16px, 1.6vw, 19px); }
+  .career-areas h2 { margin-bottom: 16px; font-size: clamp(24px, 3.5vw, 34px); }
+  .career-areas .solution { min-height: 0; }
+  .career-areas .solution p { margin-bottom: 0; }
 
   .footer { border-top: 1px solid #2b2137; background: #0d0a15; }
   .footer-content {
@@ -234,6 +242,7 @@
     .section-intro, .crm-feature, .contact, .quote-block, .ceo-profile, .footer-content { grid-template-columns: 1fr; }
     .ceo-portrait { width: min(64vw, 210px); justify-self: center; }
     .ceo-profile { gap: 24px; }
+    .career-intro h1 { max-width: 14ch; }
     .footer-content { gap: 24px; padding-block: 24px; }
     .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .section-intro { gap: 12px; margin-bottom: 22px; }
